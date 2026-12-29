@@ -55,6 +55,7 @@ Below are some of the developer ambassador programs in alphabetical order (if yo
 
 ## G - L
 
+* [Geekflare Ambassadors](https://geekflare.com/ambassadors/) - For developers, writers, creators and community organisers who build with web scraping, search and screenshot APIs. Ambassadors make one project, tutorial, integration, video or workshop a month with the Geekflare API and get 50,000 API credits every 30 days while active, early access to new APIs and feedback from the team. No follower minimum.
 * [GitHub Campus Experts](https://docs.github.com/en/education/explore-the-benefits-of-teaching-and-learning-with-github-education/use-github-at-your-educational-institution/applying-to-be-a-github-campus-expert) - Campus Experts are student leaders that strive to build diverse and inclusive spaces to learn skills, share their experiences, and build projects together. * For students only.
 * [GitHub Stars](https://stars.github.com/) - The GitHub Stars program offers impactful developers an opportunity to showcase their work, reach more people, and shape the future of GitHub. If you know an inspiring community leader, we want to hear about it.
 * [GeeksforGeeks Campus Mantri](https://www.geeksforgeeks.org/gfg-campus-mantri-program) - Campus Mantris represent GeeksforGeeks on their college campuses, helping build awareness, engage students, and promote learning and coding opportunities. * For students only.
